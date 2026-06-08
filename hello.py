@@ -1,6 +1,7 @@
 import random
 import pandas as pd
 
+print('Some changes')
 
 data = {
   "calories": [420, 380, 390],
