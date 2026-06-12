@@ -2,6 +2,8 @@ import random
 import pandas as pd
 
 print('Some changes')
+print("This is now connected to a remote repo.")
+
 print('Something else')
 data = {
   "calories": [420, 380, 390],
@@ -9,6 +11,8 @@ data = {
 }
 data_frame = pd.DataFrame(data)
 print(data_frame)
+
+
 
 
 
